@@ -40,7 +40,7 @@ x-airflow-common: &airflow-common
 
 services:
   postgres:
-    image: postgres:16
+    image: postgres:19
     container_name: raio-x-publico-db
     restart: unless-stopped
     environment:
@@ -64,7 +64,7 @@ services:
 
   # Banco só de metadados do Airflow, separado do banco do projeto
   airflow-db:
-    image: postgres:16
+    image: postgres:19
     profiles: ["airflow"]
     restart: unless-stopped
     environment:
